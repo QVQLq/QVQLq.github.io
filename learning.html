@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day" data-page="learning">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qiana · 学习记录">
+  <meta name="theme-color" content="#254b3a">
+  <title>Qiana · 学习记录</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="site-preferences.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="learning.css">
+  <script src="published-content.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="contact-data.js" defer></script>
+  <script src="home-contact.js" defer></script>
+  <script src="learning-data.js" defer></script>
+  <script src="learning-markdown.js" defer></script>
+  <script src="learning.js" defer></script>
+</head>
+<body class="inner-page">
+  <a class="skip-link" href="#content" data-en="Skip to content">跳至正文</a>
+  <header class="inner-header">
+    <div class="inner-identity">
+      <svg class="sprig" aria-hidden="true"><use href="#i-sprig"/></svg>
+      <span class="inner-brand" lang="en">Qiana</span>
+    </div>
+    <div class="inner-tools">
+      <div data-site-settings></div>
+      <a class="site-signature" data-press href="./index.html" data-en="Home ↗">首页 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-content" id="content" tabindex="-1" aria-labelledby="page-title">
+    <div class="page-heading">
+      <h1 id="page-title" data-en="Learning Notes">学习记录</h1>
+    </div>
+    <div class="reading-layout">
+      <aside class="topic-list" aria-labelledby="learning-topics">
+        <h2 id="learning-topics" data-en="Topics">主题</h2>
+        <div id="learning-categories"></div>
+      </aside>
+      <section class="reading-pane" aria-labelledby="notes">
+        <div id="learning-list-view">
+          <h2 id="notes" tabindex="-1" data-en="Notes">笔记列表</h2>
+          <div class="learning-filters">
+            <label>
+              <span data-en="Search notes">搜索笔记</span>
+              <input type="search" id="learning-query">
+            </label>
+            <label>
+              <span data-en="Tag">标签</span>
+              <select id="learning-tag"></select>
+            </label>
+            <button type="button" id="learning-reset" data-press data-en="Clear filters">清除筛选</button>
+          </div>
+          <p id="learning-count" role="status"></p>
+          <ul id="learning-notes" class="learning-notes" role="list"></ul>
+          <div class="empty-state" id="learning-empty" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>
+            <p></p>
+          </div>
+          <noscript>请启用 JavaScript 浏览笔记。 Enable JavaScript to view notes.</noscript>
+        </div>
+        <div id="learning-detail-view" hidden>
+          <a class="learning-back" href="#notes" data-en="← Back to notes">← 返回笔记</a>
+          <p id="learning-detail-meta" class="learning-meta"></p>
+          <h2 id="learning-detail-title" tabindex="-1"></h2>
+          <article class="learning-prose" id="learning-body" aria-labelledby="learning-detail-title" lang="zh-CN"></article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="page-navigation">
+    <nav data-site-dock aria-label="主导航"></nav>
+  </footer>
+</body>
+</html>

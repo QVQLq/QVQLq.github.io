@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qiana 的个人主页与作品集入口。">
+  <meta name="theme-color" content="#254b3a">
+  <title>Qiana · 个人主页</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="site-preferences.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="published-content.js" defer></script>
+  <script src="site-copy-data.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="forest-motion.js" defer></script>
+  <script src="contact-data.js" defer></script>
+  <script src="home-contact.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#welcome" data-en="Skip to content">跳至正文</a>
+  <main class="portal" aria-labelledby="welcome">
+    <div class="forest" aria-hidden="true">
+      <picture data-forest-theme="day">
+        <source data-srcset="assets/forest-home-day-v02.webp" type="image/webp">
+        <img class="forest-layer forest-day" data-src="assets/forest-home-day-v02.jpg" alt="" decoding="async">
+      </picture>
+      <picture data-forest-theme="night">
+        <source data-srcset="assets/forest-home-night-v04.webp" type="image/webp">
+        <img class="forest-layer forest-night" data-src="assets/forest-home-night-v04.jpg" alt="" decoding="async">
+      </picture>
+      <noscript><img class="forest-layer forest-day" src="assets/forest-home-day-v02.jpg" alt=""></noscript>
+    </div>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <canvas class="forest-canvas" aria-hidden="true"></canvas>
+    <div class="night-lantern" aria-hidden="true"></div>
+    <div class="day-environment" aria-hidden="true"></div>
+    <div class="fireflies" aria-hidden="true"></div>
+
+    <div data-site-settings></div>
+
+    <header class="welcome">
+      <h1 id="welcome" tabindex="-1" lang="en">Welcome</h1>
+      <p class="greeting" id="greeting" lang="zh-CN">欢迎来到我的个人主页</p>
+      <p class="signature" lang="en">Qiana</p>
+    </header>
+
+    <nav data-site-dock aria-label="主导航"></nav>
+  </main>
+
+</body>
+</html>

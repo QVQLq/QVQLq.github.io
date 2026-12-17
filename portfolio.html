@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day" data-page="portfolio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qiana · 作品集">
+  <meta name="theme-color" content="#254b3a">
+  <title>Qiana · 作品集</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="site-preferences.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="published-content.js" defer></script>
+  <script src="home.js" defer></script>
+  <script src="contact-data.js" defer></script>
+  <script src="home-contact.js" defer></script>
+  <script src="portfolio-data.js" defer></script>
+  <script src="portfolio.js" defer></script>
+</head>
+<body class="inner-page">
+  <a class="skip-link" href="#content" data-en="Skip to content">跳至正文</a>
+  <header class="inner-header">
+    <div class="inner-identity">
+      <svg class="sprig" aria-hidden="true"><use href="#i-sprig"/></svg>
+      <span class="inner-brand" lang="en">Qiana</span>
+    </div>
+    <div class="inner-tools">
+      <div data-site-settings></div>
+      <a class="site-signature" data-press href="./index.html" data-en="Home ↗">首页 ↗</a>
+    </div>
+  </header>
+
+  <main class="page-content" id="content" tabindex="-1" aria-labelledby="page-title">
+    <div class="page-heading">
+      <h1 id="page-title" data-en="Portfolio">作品集</h1>
+      <p data-en="Selected projects and case studies">精选作品与项目记录</p>
+    </div>
+    <section class="portfolio-archive" aria-label="作品档案" id="portfolio-archive">
+      <div class="archive-toolbar">
+        <p class="archive-count" id="archive-count" role="status"></p>
+        <div class="archive-controls">
+          <div class="archive-control">
+            <label id="archive-category-label" for="archive-category" data-en="Category">分类</label>
+            <select id="archive-category">
+              <option value="">全部分类</option>
+            </select>
+          </div>
+          <div class="archive-control">
+            <label id="archive-order-label" for="archive-order" data-en="Order">排序</label>
+            <select id="archive-order">
+              <option value="newest" data-en="Newest first">时间从新到旧</option>
+              <option value="oldest" data-en="Oldest first">时间从旧到新</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <ol class="archive-list" id="archive-list" role="list"></ol>
+      <p class="archive-empty" id="archive-empty" hidden></p>
+      <noscript>请启用 JavaScript 浏览作品档案。 Enable JavaScript to view the archive.</noscript>
+    </section>
+  </main>
+
+  <footer class="page-navigation">
+    <nav data-site-dock aria-label="主导航"></nav>
+  </footer>
+</body>
+</html>
